@@ -22,8 +22,7 @@
   <header class="site-header" id="header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <img src="images/logo.webp" alt="מקום בלב" class="brand-logo">
-        <span class="brand-text"><strong>מקום בלב</strong><small>אירוח בלב הערבה</small></span>
+        <img src="images/logo-makombalevey.webp" alt="מקום בלב - צימרים וחדרי אירוח במושב עין יהב" class="brand-logo-full" width="720" height="330">
       </a>
       <nav class="main-nav" id="nav">${navLinks}<a href="en/${path}" class="nav-lang" lang="en"><img class="lang-flag" src="images/flag-en.webp" width="20" height="13" alt=""> English</a></nav>
       <a href="contact.html" class="btn btn-contact">יצירת קשר<svg class="btn-ic" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg></a>
@@ -43,8 +42,7 @@
     <div class="container footer-head"><h3 class="footer-heading">מפת האתר</h3></div>
     <div class="container footer-grid">
       <div class="footer-col footer-brand">
-        <img src="images/logo.webp" alt="מקום בלב" class="footer-logo">
-        <p class="footer-tag">אירוח בלב הערבה</p>
+        <a href="index.html" class="footer-logo-full" aria-label="מקום בלב – לעמוד הבית"><img src="images/logo-makombalevey-white.webp" alt="מקום בלב - צימרים וחדרי אירוח במושב עין יהב" width="720" height="330" loading="lazy"></a>
         <p class="footer-desc">מתחם אירוח שקט ומטופח בעין יהב — צימרים משפחתיים, בקתות עץ וחדרי החאן בלב המדבר.</p>
       </div>
       <div class="footer-col">
@@ -61,7 +59,7 @@
       </div>
     </div>
     <div class="footer-bottom"><div class="container footer-bottom-inner">
-      <span class="copyright">© <span id="year"></span> כל הזכויות שמורות למקום בלב - אירוח בלב הערבה</span>
+      <span class="copyright">© <span id="year"></span> כל הזכויות שמורות למקום בלב - צימרים וחדרי אירוח במושב עין יהב</span>
       <span class="footer-legal"><a href="accessibility.html">הצהרת נגישות</a><a href="privacy.html">מדיניות פרטיות</a></span>
       <a class="footer-credit" href="https://ombee.co.il" target="_blank" rel="noopener"><small>עיצוב ובנייה ע"י:</small><img src="images/ombee-logo.webp" alt="OMBee - Graphic Design And UI/UX"></a>
     </div></div>

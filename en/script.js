@@ -21,8 +21,8 @@
   <header class="site-header" id="header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <img src="../images/logo.webp" alt="Makom Balev" class="brand-logo">
-        <span class="brand-text"><strong>Makom Balev</strong><small>Hospitality in the Arava</small></span>
+        <img src="../images/icon-makombalevey.webp" alt="Makom Balev" class="brand-logo">
+        <span class="brand-text"><strong>Makom Balev</strong><small>Zimmers &amp; Guest Rooms in Moshav Ein Yahav</small></span>
       </a>
       <nav class="main-nav" id="nav">${navLinks}<a href="../${path}" class="nav-lang" lang="he"><img class="lang-flag" src="../images/flag-he.webp" width="20" height="13" alt=""> עברית</a></nav>
       <a href="contact.html" class="btn btn-contact">Contact us<svg class="btn-ic" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg></a>
@@ -42,8 +42,8 @@
     <div class="container footer-head"><h3 class="footer-heading">Site Map</h3></div>
     <div class="container footer-grid">
       <div class="footer-col footer-brand">
-        <img src="../images/logo.webp" alt="Makom Balev" class="footer-logo">
-        <p class="footer-tag">Hospitality in the Arava</p>
+        <img src="../images/icon-makombalevey.webp" alt="Makom Balev" class="footer-logo">
+        <p class="footer-tag">Zimmers &amp; Guest Rooms in Moshav Ein Yahav</p>
         <p class="footer-desc">A quiet, well-kept guest compound in Ein Yahav — family cottages, wooden cabins and Khan rooms in the heart of the desert.</p>
       </div>
       <div class="footer-col">
@@ -60,7 +60,7 @@
       </div>
     </div>
     <div class="footer-bottom"><div class="container footer-bottom-inner">
-      <span class="copyright">© <span id="year"></span> All rights reserved to Makom Balev - Hospitality in the Arava</span>
+      <span class="copyright">© <span id="year"></span> All rights reserved to Makom Balev - Zimmers &amp; Guest Rooms in Moshav Ein Yahav</span>
       <span class="footer-legal"><a href="accessibility.html">Accessibility Statement</a><a href="privacy.html">Privacy Policy</a></span>
       <a class="footer-credit" href="https://ombee.co.il" target="_blank" rel="noopener"><small>Design & build by:</small><img src="../images/ombee-logo.webp" alt="OMBee - Graphic Design And UI/UX"></a>
     </div></div>
